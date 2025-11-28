@@ -1,0 +1,1 @@
+rootProject.name = "Java_book_manager"
